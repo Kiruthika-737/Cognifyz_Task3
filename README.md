@@ -1,4 +1,4 @@
-# Task 3 - Advanced CSS Styling & Responsive Design
+# Advanced CSS Styling & Responsive Design
 
 **Author:** Kiruthika  
 **Internship Domain:** Full Stack Development (Cognifyz Technologies)
